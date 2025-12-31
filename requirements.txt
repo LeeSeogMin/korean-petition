@@ -1,0 +1,17 @@
+# 청와대 국민청원 데이터 분석 프로젝트 의존성
+# Python 3.8 이상 필요
+
+# 데이터 처리
+pandas>=1.3.0
+numpy>=1.21.0
+
+# 머신러닝
+scikit-learn>=1.0.0
+
+# 문서 변환 (선택사항)
+pypandoc>=1.7.0
+python-docx>=0.8.11
+
+# 청와대 청원 데이터 수집
+# petitions_dataset 패키지는 별도 설치 필요
+# 설치: pip install git+https://github.com/lovit/petitions_dataset.git
